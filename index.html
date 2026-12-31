@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASAP Dev Consulting</title>
+<meta name="description" content="Consultoria e desenvolvimento de sistemas em Três Corações, MG.">
+<style>
+  :root {
+    --fundo: #f4f7f6;
+    --tinta: #12302e;
+    --suave: #4c6663;
+    --linha: #c5d2cf;
+    --destaque: #0b6b5f;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--fundo);
+    color: var(--tinta);
+    font: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  }
+  .topo { background: var(--tinta); color: var(--fundo); }
+  .faixa { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+  .topo .faixa { padding-top: clamp(4rem, 14vw, 8rem); padding-bottom: clamp(2.5rem, 7vw, 4rem); }
+  h1 {
+    font-size: clamp(2.25rem, 8vw, 4.5rem);
+    font-weight: 650;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .topo p { margin-top: 1rem; font-size: 1.25rem; color: #c3d6d2; }
+  section { padding: 3rem 0; }
+  section + section { border-top: 1px solid var(--linha); }
+  h2 { font-size: 1.25rem; font-weight: 650; }
+  ul { list-style: none; padding: 0; }
+  li { font-size: 1.1875rem; line-height: 1.4; padding: 0.875rem 0; }
+  li + li { border-top: 1px solid var(--linha); }
+  li:first-child { padding-top: 0; }
+  li:last-child { padding-bottom: 0; }
+  dt { color: var(--suave); }
+  dd + dt { margin-top: 1rem; }
+  dd { font-size: 1.1875rem; overflow-wrap: anywhere; }
+  a { color: var(--destaque); text-underline-offset: 0.2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+  footer { border-top: 1px solid var(--linha); color: var(--suave); font-size: 0.9375rem; }
+  footer .faixa { padding-top: 1.5rem; padding-bottom: 2.5rem; }
+  section h2 { margin-bottom: 1.25rem; }
+  @media (min-width: 44rem) {
+    section { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; padding: 4rem 0; }
+    section h2 { margin: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="faixa">
+    <h1>ASAP Dev Consulting</h1>
+    <p>Consultoria e desenvolvimento de sistemas</p>
+  </div>
+</header>
+<main class="faixa">
+  <section>
+    <h2>O que fazemos</h2>
+    <ul>
+      <li>Consultoria em tecnologia da informação</li>
+      <li>Desenvolvimento de software sob encomenda</li>
+      <li>Suporte técnico e manutenção</li>
+      <li>Treinamento em informática</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Contato</h2>
+    <dl>
+      <dt>Telefone</dt>
+      <dd><a href="tel:+5535991438986">(35) 99143-8986</a></dd>
+      <dt>E-mail</dt>
+      <dd><a href="mailto:glei.rodrigues@hotmail.com">glei.rodrigues@hotmail.com</a></dd>
+      <dt>Cidade</dt>
+      <dd>Três Corações, MG</dd>
+    </dl>
+  </section>
+</main>
+<footer>
+  <div class="faixa">
+    <p>G R SILVA DESENVOLVIMENTO E CONSULTORIA EM TI</p>
+    <p>CNPJ 44.356.963/0001-06</p>
+  </div>
+</footer>
+</body>
+</html>
